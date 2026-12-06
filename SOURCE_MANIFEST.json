@@ -1,0 +1,77 @@
+{
+  "ablation_study/core_20261111/model.py": {
+    "sha256": "ce3e60d8706106ec8cce2a497a3022c7bb18860993575b8e326bee694df190cc",
+    "copied_from": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-18\\new-chat\\ablation_study\\core_20261111\\model.py",
+    "frozen_protocol_match": true
+  },
+  "ablation_study/dual_scale_20261116/manager.py": {
+    "sha256": "52dc34fb9a43fa63f0467bf3c69179ce4219564504ac36718c462bcd757ffedc",
+    "copied_from": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-18\\new-chat\\ablation_study\\dual_scale_20261116\\manager.py",
+    "frozen_protocol_match": true
+  },
+  "ablation_study/dual_scale_20261116/model.py": {
+    "sha256": "69ef2a8e2677d5ce52cdc8b4138a5a6a00d4308f6bb3cb751a3ffdda91951ee7",
+    "copied_from": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-18\\new-chat\\ablation_study\\dual_scale_20261116\\model.py",
+    "frozen_protocol_match": true
+  },
+  "anchored_training_20261120/model.py": {
+    "sha256": "92aeba16ba2bdb88a2d6c5940d25045ec89cde26cd366673712d128b0b5520a5",
+    "copied_from": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-18\\new-chat\\anchored_training_20261120\\model.py",
+    "frozen_protocol_match": true
+  },
+  "anchored_twoscale_20261120/decoder.py": {
+    "sha256": "af7f0fd2fa123b5cedd48cf19d01424e1818431b4489b6bab4cd94e41e2e5e94",
+    "copied_from": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-18\\new-chat\\anchored_twoscale_20261120\\decoder.py",
+    "frozen_protocol_match": true
+  },
+  "holter_twoscalelite_full_20261121/__init__.py": {
+    "sha256": "30f63cf25abc26a5dec5d2ee1eaf0147900f08751ed43718b3260f8098e417ad",
+    "copied_from": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-18\\new-chat\\holter_twoscalelite_full_20261121\\__init__.py",
+    "frozen_protocol_match": true
+  },
+  "holter_twoscalelite_full_20261121/core.py": {
+    "sha256": "33034430fa0db041f918c1c2d568b1a36e90a5a334e665d6e638c3858958337b",
+    "copied_from": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-18\\new-chat\\holter_twoscalelite_full_20261121\\core.py",
+    "frozen_protocol_match": true
+  },
+  "holter_twoscalelite_full_20261121/data.py": {
+    "sha256": "4be2ed92333df464f43c76377cda8c0ba4be93a795d0fdc209b371acafaaa6bc",
+    "copied_from": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-18\\new-chat\\holter_twoscalelite_full_20261121\\data.py",
+    "frozen_protocol_match": true
+  },
+  "holter_twoscalelite_full_20261121/manager.py": {
+    "sha256": "5a9aa3e7e227c1bc1d345756c008d01802c934875de0ded8b99b4659ba603399",
+    "copied_from": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-18\\new-chat\\holter_twoscalelite_full_20261121\\manager.py",
+    "frozen_protocol_match": true
+  },
+  "holter_twoscalelite_full_20261121/report.py": {
+    "sha256": "6a61e6f894d42a2e730893447b8ce48c6f5d01a17c5c2006e82c71c184151519",
+    "copied_from": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-18\\new-chat\\holter_twoscalelite_full_20261121\\report.py",
+    "frozen_protocol_match": true
+  },
+  "holter_twoscalelite_full_20261121/tests.py": {
+    "sha256": "cb5ff1903786e79583bee0f24a53cab4a07bd3a778ba2b36fa9f882f5f1b2bfc",
+    "copied_from": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-18\\new-chat\\holter_twoscalelite_full_20261121\\tests.py",
+    "frozen_protocol_match": true
+  },
+  "holter_twoscalelite_full_20261121/worker.py": {
+    "sha256": "f73653969637e141b0b02ba0c803b44884aed13eef8d1f2fd2ff5fe7be6a50c7",
+    "copied_from": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-18\\new-chat\\holter_twoscalelite_full_20261121\\worker.py",
+    "frozen_protocol_match": true
+  },
+  "models.py": {
+    "sha256": "73fdcd703a98b62b98b38baaf7c8275c95eb8e4c434d9787e1db9c66ec2b1f55",
+    "copied_from": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-18\\new-chat\\paper_twoscalelite_20261130_technical_methods\\revision_technical_20261130\\implementation_reference\\models.py",
+    "frozen_protocol_match": true
+  },
+  "sparselead_lite_20261022/model.py": {
+    "sha256": "93c3fb310acdfc2e0675b9bf06bc66501dc2d3d5e078b08c8fe47317617dda10",
+    "copied_from": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-18\\new-chat\\sparselead_lite_20261022\\model.py",
+    "frozen_protocol_match": true
+  },
+  "universal_sparse_lead_stage1_20260921/model.py": {
+    "sha256": "be5bc15a21edfb5442664baaebd494bd60a6bb63630e2006340014ae3afac69f",
+    "copied_from": "C:\\Users\\Administrator\\Documents\\Codex\\2026-08-18\\new-chat\\paper_twoscalelite_20261130_technical_methods\\revision_technical_20261130\\implementation_reference\\universal_sparse_lead_stage1_20260921\\model.py",
+    "frozen_protocol_match": true
+  }
+}

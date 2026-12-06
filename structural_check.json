@@ -1,0 +1,21 @@
+{
+  "state": "PASSED",
+  "input_shape": [
+    2,
+    12,
+    1280
+  ],
+  "output_shape": [
+    2,
+    12,
+    1280
+  ],
+  "observed_samples_exactly_preserved": true,
+  "random_input_only": true,
+  "costs": {
+    "parameters": 386785,
+    "partial_GFLOPs": 0.640604736,
+    "samples": 1280,
+    "definition": "Conv1d and Linear, two FLOPs per MAC; geometry and normalization excluded"
+  }
+}
